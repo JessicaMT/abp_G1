@@ -1,0 +1,5 @@
+Git init- Inicializar depósito
+
+Estos pasos se repiten a lo largo del proyecyo:
+2 git add .
+3 git commit - m ""
