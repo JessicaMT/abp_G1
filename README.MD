@@ -29,6 +29,7 @@ python -m http.server 8000
 # o con Node (si tienes http-server instalado)
 npx http-server -c-1 . 8000
 Luego abrir http://localhost:8000 en el navegador.
+```bash
 
 **Estructura del proyecto (resumen):**
 
